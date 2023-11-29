@@ -7,7 +7,7 @@
 
 Below are the available commands:
 
--level <number>   
-    -Set the player level.   
-    -Examples:   
-        --level 88   
+- level <number>   
+    - Set the player level.   
+    - Examples:   
+        -- level 88   
