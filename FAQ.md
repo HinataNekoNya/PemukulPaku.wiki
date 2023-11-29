@@ -17,3 +17,8 @@
 
 * **Make sure** you have placed your resources in the right place.
 
+## **It Was Working Yesterday, I Swear**
+
+### **Fix Steps**
+
+* Try deleting config.json, if still broken get support.
