@@ -14,4 +14,4 @@
 3. Put your extracted resources in the Resources directory.
 
 ├───Resources     
-│   └───ExcelOutputAsset    
+│ &thinsp; &thinsp; &thinsp;└───ExcelOutputAsset    
