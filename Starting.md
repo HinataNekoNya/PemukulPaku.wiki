@@ -27,7 +27,7 @@
     - [mitmproxy](https://gist.github.com/rafi1212122/5cc76297d6cf6396de5fc572d1e55812#file-proxy-py) ([mirror](https://gist.github.com/HinataNekoNya/1e4743cdb23e20e9cea4c9190d28ad8a))
     - Fiddler
 
-`import System;
+```import System;
 import System.Windows.Forms;
 import Fiddler;
 import System.Text.RegularExpressions;
@@ -38,4 +38,4 @@ class Handlers
             oS.host = "localhost";
         }
     }
-};`
+};```
