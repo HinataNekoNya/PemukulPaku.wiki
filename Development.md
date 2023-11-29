@@ -5,7 +5,7 @@
 * Download and put resources in Common\Resources
 
 <p>├───Common<br>
-│ &emsp; &thinsp; └───Resources<br>
+│ &emsp; └───Resources<br>
 │ &thinsp; &thinsp;└───ExcelOutputAsset<br>
 │ &thinsp;└───Proto.cs</p>
 
