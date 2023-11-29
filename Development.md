@@ -5,9 +5,9 @@
 * Download and put resources in Common\Resources
 
 > Common
-> > Resources
-> > > ExcelOutputAsset
-> > > Proto.cs
+>  Resources
+>  ExcelOutputAsset
+>  Proto.cs
 
  ├───Common
  │   └───Resources
