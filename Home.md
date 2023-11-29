@@ -1,6 +1,6 @@
 Welcome to the PemukulPaku wiki!
 
-#**Getting Started**
+# **Getting Started**
 ***
 
 [Starting](https://github.com/HinataNekoNya/PemukulPaku/wiki/Starting)
