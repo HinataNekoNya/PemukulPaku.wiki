@@ -4,10 +4,10 @@
 
 * Download and put resources in Common\Resources
 
-├───Common     
-│   *└───Resources     
-│       *└───ExcelOutputAsset     
-│       *└───Proto.cs     
+<p>├───Common<br>
+│   └───Resources<br>
+│       └───ExcelOutputAsset<br>
+│       └───Proto.cs</p>
 
 
 ## **Building**
