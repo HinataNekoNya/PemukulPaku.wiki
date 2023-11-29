@@ -7,7 +7,7 @@
 
 Below are the available commands:
 
-1. level <number>   
+1. level `<number>`   
     - Set the player level.   
     - Examples:   
         - level 88   
