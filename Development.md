@@ -6,7 +6,7 @@
 
 <p>├───Common<br>
 │ &emsp; &thinsp; &thinsp;└───Resources<br>
-│ &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp;└───ExcelOutputAsset<br>
+│ &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; &thinsp; └───ExcelOutputAsset<br>
 │ &thinsp;└───Proto.cs</p>
 
 
