@@ -15,3 +15,14 @@
 
 ├───Resources     
 │ &thinsp; &thinsp; &thinsp; &thinsp;└───ExcelOutputAsset    
+
+## **Starting the Server**
+
+1. Run PemukulPaku.exe
+
+## **Connecting to the Server**
+
+1. Choose the proxy you wanna use (mitmproxy/Fiddler reccomended)
+2. Use one of the below script for the proxy configuration:
+    - [mitmproxy](https://gist.github.com/rafi1212122/5cc76297d6cf6396de5fc572d1e55812#file-proxy-py) ([mirror](https://gist.github.com/HinataNekoNya/1e4743cdb23e20e9cea4c9190d28ad8a))
+    - 
